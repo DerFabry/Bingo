@@ -15,7 +15,7 @@ nummer,name,hinweis
 14,Schloss,Verbirgt ein Geheimnis
 15,Fußspuren,Jemand war hier
 16,Fragezeichen,Das Symbol der Detektive
-17,Geheimschrift,Eine verschlüsselte Nachricht
+17,Morsecode,Eine verschlüsselte Nachricht
 18,Schatzkarte,Zeigt den Weg zum Ziel
 19,Aktenordner,Sammelt wichtige Informationen
 20,Briefumschlag,Enthält eine Nachricht
@@ -25,13 +25,13 @@ nummer,name,hinweis
 24,Bibliothek,Ein guter Ort für Recherchen
 25,Friedhof,Ein unheimlicher Schauplatz
 26,Lagerhalle,Hier kann sich vieles verbergen
-27,Tunnel,Ein geheimer Durchgang
+27,Pistole,Die Tatwaffe
 28,Gespenst,Vielleicht echt oder nur ein Trick
-29,Schwarzer Hund,Ein mysteriöses Wesen
+29,Mond,Nachts im Dunkeln
 30,Schatztruhe,Enthält wertvolle Funde
 31,Diamant,Ein begehrtes Objekt
 32,Piratenschiff,Ein Abenteuer auf See
 33,Skelett,Ein gruseliger Fund
-34,Maske,Jemand verbirgt seine Identität
-35,Eule,Ein nächtlicher Beobachter
-36,Fledermaus,Flattert durch die Dunkelheit
+34,Polly,Der Super-Papagei
+35,Onkel Titus,Genialer Tüftler
+36,Tante Mathilda,Grandiose Bäckerin
